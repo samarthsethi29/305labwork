@@ -1,0 +1,6 @@
+open 1RG7
+delete solvent
+delete ~protein
+addh
+save /Users/samarthsethi/Desktop/305lab/lab11/docking_output/receptor_prepared.pdb format pdb
+exit

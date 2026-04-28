@@ -1,0 +1,4 @@
+open /Users/samarthsethi/Desktop/305lab/lab11/docking_output/ligand.sdf
+addh
+save /Users/samarthsethi/Desktop/305lab/lab11/docking_output/ligand_prepared.mol2 format mol2
+exit

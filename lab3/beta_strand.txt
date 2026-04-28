@@ -1,0 +1,6 @@
+res THR phi -94.12 psi 130.16 omega -179.49 chi1 -53.43
+res TYR phi -118.91 psi 150.32 omega 178.77 chi1 -70.60
+res LYS phi -119.14 psi 154.06 omega 179.21 chi1 -166.50
+res LEU phi -130.24 psi 126.59 omega 174.78 chi1 170.61
+res ILE phi -102.91 psi 122.21 omega 175.58 chi1 -64.65
+res LEU phi -102.99 psi 122.37 omega -178.00 chi1 -62.88

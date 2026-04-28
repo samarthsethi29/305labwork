@@ -1,0 +1,12 @@
+receptor = receptor.pdbqt
+ligand = ligand.pdbqt
+
+center_x = 5.97
+center_y = 24.68
+center_z = 20.92
+
+size_x = 50
+size_y = 50
+size_z = 50
+
+exhaustiveness = 8

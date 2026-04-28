@@ -1,0 +1,6 @@
+open /Users/samarthsethi/Desktop/305lab/lab11/docking_output/receptor_prepared.pdb
+open /Users/samarthsethi/Desktop/305lab/lab11/docking_output/ligand_prepared.mol2
+select all
+measure center sel
+log save /Users/samarthsethi/Desktop/305lab/lab11/docking_output/_center.txt
+exit
